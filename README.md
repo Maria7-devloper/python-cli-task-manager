@@ -1,6 +1,13 @@
-![Python CLI Task Manager banner](assets/banner.svg)
-[![Live preview(https://img.shields.io/badge/Live%20Preview-Open%20Website-7057e8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://Maria7-devloper.github.io/python-cli-task-manager/)
-]
+<p align="center">
+  <img src="assets/banner.svg" alt="Python CLI Task Manager banner">
+</p>
+
+<p align="center">
+  <a href="https://Maria7-devloper.github.io/python-cli-task-manager/">
+    <img src="https://img.shields.io/badge/LIVE%20PREVIEW-OPEN%20WEBSITE-7057e8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Preview">
+  </a>
+</p>
+
 # Python CLI Task Manager
 
 
