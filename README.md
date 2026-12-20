@@ -1,6 +1,10 @@
 ![Python CLI Task Manager banner](assets/banner.svg)
-
+[![Live preview(https://img.shields.io/badge/Live%20Preview-Open%20Website-7057e8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://Maria7-devloper.github.io/python-cli-task-manager/)
+]
 # Python CLI Task Manager
+
+
+
 
 ## 1. Project Title and Overview
 
